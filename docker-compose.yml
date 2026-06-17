@@ -1,0 +1,13 @@
+services:
+  pokedex-app:
+    build: .
+    container_name: pokedex-app
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    networks:
+      - pokedex-net
+
+networks:
+  pokedex-net:
+    name: pokedex-net
